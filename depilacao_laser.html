@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Depilação a Laser - Guia Completo & Serviços</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 12mm 10mm;
+      background-color: #faf7f8;
+    }
+    
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      color: #333333;
+      margin: 0;
+      padding: 0;
+      font-size: 10pt;
+      line-height: 1.5;
+      background-color: #faf7f8;
+    }
+
+    /* Banner / Title Header */
+    .header-banner {
+      background: linear-gradient(135deg, #7c3aed 0%, #a855f7 50%, #ec4899 100%);
+      color: #ffffff;
+      padding: 24px 20px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+
+    .header-title {
+      font-size: 22pt;
+      font-weight: 800;
+      margin: 0 0 6px 0;
+      letter-spacing: -0.5px;
+      color: #ffffff;
+    }
+
+    .header-subtitle {
+      font-size: 11pt;
+      margin: 0;
+      opacity: 0.95;
+      font-weight: 300;
+    }
+
+    /* Section Styling */
+    .section-title {
+      font-size: 13pt;
+      color: #6b21a8;
+      font-weight: 700;
+      border-left: 4px solid #a855f7;
+      padding-left: 10px;
+      margin: 20px 0 12px 0;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      page-break-after: avoid;
+    }
+
+    h3 {
+      font-size: 11pt;
+      color: #4c1d95;
+      margin: 12px 0 6px 0;
+      page-break-after: avoid;
+    }
+
+    p {
+      margin: 0 0 10px 0;
+      color: #4b5563;
+      text-align: justify;
+    }
+
+    /* Layout Tables (Flex / Grid replacement for WeasyPrint) */
+    .table-layout {
+      width: 100%;
+      border-collapse: separate;
+      border-spacing: 12px 0;
+      margin-left: -12px;
+      margin-right: -12px;
+      margin-bottom: 15px;
+    }
+
+    .table-layout td {
+      vertical-align: top;
+      padding: 0;
+    }
+
+    .col-33 {
+      width: 33.33%;
+    }
+
+    .col-50 {
+      width: 50%;
+    }
+
+    .col-60 {
+      width: 60%;
+    }
+
+    .col-40 {
+      width: 40%;
+    }
+
+    /* Cards & Boxes */
+    .card {
+      background: #ffffff;
+      border: 1px solid #f3e8ff;
+      border-radius: 8px;
+      padding: 14px;
+      height: 100%;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+    }
+
+    .card h4 {
+      color: #7c3aed;
+      margin: 0 0 6px 0;
+      font-size: 10.5pt;
+    }
+
+    .card p {
+      font-size: 9pt;
+      margin: 0;
+      color: #6b7280;
+      text-align: left;
+    }
+
+    /* Decorative Images (SVG placeholders) */
+    .img-placeholder {
+      width: 100%;
+      border-radius: 6px;
+      display: block;
+      margin-bottom: 10px;
+    }
+
+    /* Highlight Banner / Info Box */
+    .info-box {
+      background-color: #f3e8ff;
+      border-left: 4px solid #7c3aed;
+      padding: 12px 15px;
+      border-radius: 0 8px 8px 0;
+      margin: 15px 0;
+    }
+
+    .info-box p {
+      margin: 0;
+      color: #581c87;
+      font-size: 9.5pt;
+    }
+
+    /* Structured Data Table */
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 15px 0;
+      background: #ffffff;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid #e9d5ff;
+    }
+
+    .data-table th {
+      background-color: #7c3aed;
+      color: #ffffff;
+      text-align: left;
+      padding: 8px 12px;
+      font-size: 9.5pt;
+      font-weight: 600;
+    }
+
+    .data-table td {
+      padding: 8px 12px;
+      border-bottom: 1px solid #f3e8ff;
+      font-size: 9pt;
+      color: #374151;
+    }
+
+    .data-table tr:nth-child(even) {
+      background-color: #faf5ff;
+    }
+
+    .data-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* Bullet List */
+    ul {
+      margin: 0 0 12px 0;
+      padding-left: 18px;
+      color: #4b5563;
+    }
+
+    li {
+      margin-bottom: 4px;
+      font-size: 9.5pt;
+    }
+
+    /* CTA Section */
+    .cta-box {
+      background: linear-gradient(135deg, #f472b6 0%, #a855f7 100%);
+      color: #ffffff;
+      text-align: center;
+      padding: 18px;
+      border-radius: 8px;
+      margin-top: 20px;
+    }
+
+    .cta-box h3 {
+      color: #ffffff;
+      margin: 0 0 6px 0;
+      font-size: 13pt;
+    }
+
+    .cta-box p {
+      color: #fce7f3;
+      margin: 0 0 12px 0;
+      text-align: center;
+      font-size: 9.5pt;
+    }
+
+    .btn-static {
+      display: inline-block;
+      background-color: #ffffff;
+      color: #7c3aed;
+      font-weight: bold;
+      padding: 8px 20px;
+      border-radius: 20px;
+      text-decoration: none;
+      font-size: 9.5pt;
+    }
+
+    .footer {
+      text-align: center;
+      font-size: 8pt;
+      color: #9ca3af;
+      margin-top: 25px;
+      border-top: 1px solid #e5e7eb;
+      padding-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header Banner -->
+  <div class="header-banner">
+    <h1 class="header-title">Depilação a Laser</h1>
+    <p class="header-subtitle">Guia Completo, Tecnologia Avançada e Protocolos de Tratamento Definitivo</p>
+  </div>
+
+  <!-- Intro Section -->
+  <table class="table-layout">
+    <tr>
+      <td class="col-60">
+        <h2 class="section-title">O que é a Depilação a Laser?</h2>
+        <p>A depilação a laser é o método mais eficaz e seguro para a remoção progressiva e definitiva dos pelos corporais e faciais. O tratamento utiliza um feixe de luz concentrado de alta intensidade que atinge seletivamente o pigmento (melanina) presente na raiz do pelo.</p>
+        <p>Ao absorver a luz do laser, a energia luminosa é convertida em energia térmica (calor), cauterizando o bulbo capilar e impedindo o surgimento de novos fios sem danificar a pele ao redor.</p>
+      </td>
+      <td class="col-40">
+        <!-- SVG Image Placeholder: Laser Hair Removal Graphic -->
+        <svg class="img-placeholder" viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg">
+          <rect width="400" height="250" fill="#f3e8ff" rx="8"/>
+          <!-- Skin Layer -->
+          <rect x="0" y="160" width="400" height="90" fill="#fbcfe8" />
+          <line x1="0" y1="160" x2="400" y2="160" stroke="#f472b6" stroke-width="3"/>
+          <!-- Hair Follicle -->
+          <path d="M 200,160 Q 190,200 200,220" stroke="#4c1d95" stroke-width="6" fill="none" stroke-linecap="round"/>
+          <circle cx="200" cy="220" r="10" fill="#4c1d95"/>
+          <!-- Laser Beam -->
+          <polygon points="170,0 230,0 210,210 190,210" fill="url(#laserGrad)" opacity="0.85"/>
+          <!-- Laser Appliance -->
+          <rect x="150" y="0" width="100" height="40" fill="#7c3aed" rx="5"/>
+          <text x="200" y="25" fill="#ffffff" font-size="12" font-weight="bold" text-anchor="middle">APLICADOR LASER</text>
+          <text x="200" y="140" fill="#be185d" font-size="11" font-weight="bold" text-anchor="middle">ENERGIA TÉRMICA</text>
+          <defs>
+            <linearGradient id="laserGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="#ec4899" stop-opacity="0.8"/>
+              <stop offset="100%" stop-color="#ef4444" stop-opacity="0.9"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </td>
+    </tr>
+  </table>
+
+  <!-- Key Benefits Cards -->
+  <h2 class="section-title">Principais Benefícios</h2>
+  <table class="table-layout">
+    <tr>
+      <td class="col-33">
+        <div class="card">
+          <!-- Mini SVG Icon -->
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#7c3aed" stroke-width="2" style="margin-bottom: 8px;">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polyline points="12 6 12 12 16 14"></polyline>
+          </svg>
+          <h4>Resultados Duradouros</h4>
+          <p>Elimina até 90% dos pelos de forma definitiva, eliminando a necessidade de depilações constantes com cera ou lâmina.</p>
+        </div>
+      </td>
+      <td class="col-33">
+        <div class="card">
+          <!-- Mini SVG Icon -->
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#7c3aed" stroke-width="2" style="margin-bottom: 8px;">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+          </svg>
+          <h4>Fim da Foliculite</h4>
+          <p>Trata e previne pelos encravados e inflamações na pele, deixando a superfície extremamente lisa, uniforme e macia.</p>
+        </div>
+      </td>
+      <td class="col-33">
+        <div class="card">
+          <!-- Mini SVG Icon -->
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#7c3aed" stroke-width="2" style="margin-bottom: 8px;">
+            <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+          </svg>
+          <h4>Custo-Benefício</h4>
+          <p>Investimento inteligente a longo prazo, reduzindo custos contínuos com produtos descartáveis e sessões de cera.</p>
+        </div>
+      </td>
+    </tr>
+  </table>
+
+  <!-- Technologies Comparison -->
+  <h2 class="section-title">Tecnologias Utilizadas</h2>
+  <p>Cada tecnologia de laser possui um comprimento de onda específico, indicado para diferentes fototipos de pele e espessuras de fio:</p>
+
+  <table class="data-table">
+    <thead>
+      <tr>
+        <th>Tipo de Laser</th>
+        <th>Comprimento de Onda</th>
+        <th>Indicação Principal</th>
+        <th>Características</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Laser de Diodo</strong></td>
+        <td>810 nm</td>
+        <td>Fototipos I a V (Peles claras a morenas)</td>
+        <td>Padrão ouro em eficácia; atinge camadas mais profundas do folículo.</td>
+      </tr>
+      <tr>
+        <td><strong>Laser Alexandrite</strong></td>
+        <td>755 nm</td>
+        <td>Fototipos I a III (Peles claras)</td>
+        <td>Alta afinidade pela melanina; excelente para pelos finos e claros.</td>
+      </tr>
+      <tr>
+        <td><strong>Laser Nd:YAG</strong></td>
+        <td>1064 nm</td>
+        <td>Fototipos V e VI (Peles negras e bronzeadas)</td>
+        <td>Menor absorção de melanina na epiderme, oferecendo máxima segurança para peles escuras.</td>
+      </tr>
+      <tr>
+        <td><strong>Trilaser (3 Comprimentos)</strong></td>
+        <td>755nm + 810nm + 1064nm</td>
+        <td>Todos os tipos de pele</td>
+        <td>Combina as três tecnologias em uma única ponteira para máxima eficiência.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- Info Highlight Box -->
+  <div class="info-box">
+    <p><strong>Nota de Segurança:</strong> Todos os nossos equipamentos possuem registro ativo na ANVISA e passam por calibrações periódicas para garantir total segurança e eficácia no seu tratamento.</p>
+  </div>
+
+  <!-- Care Instructions (Two Columns) -->
+  <h2 class="section-title">Cuidados Antes e Depois do Tratamento</h2>
+  <table class="table-layout">
+    <tr>
+      <td class="col-50">
+        <div class="card">
+          <h3 style="color: #059669; margin-top:0;">Cuidados Pré-Sessão</h3>
+          <ul>
+            <li>Raspar a área com lâmina 24h antes do procedimento.</li>
+            <li>Evitar exposição solar direta na região 15 dias antes.</li>
+            <li>Não utilizar cera ou pinça nas 4 semanas anteriores.</li>
+            <li>Manter a pele bem hidratada nos dias que antecedem.</li>
+            <li>Suspender o uso de ácidos e esfoliantes no local.</li>
+          </ul>
+        </div>
+      </td>
+      <td class="col-50">
+        <div class="card">
+          <h3 style="color: #d97706; margin-top:0;">Cuidados Pós-Sessão</h3>
+          <ul>
+            <li>Aplicar protetor solar (FPS 30+) diariamente na área exposta.</li>
+            <li>Usar géis calmantes (como Aloe Vera) se houver leve vermelhidão.</li>
+            <li>Evitar banhos muito quentes e saunas por 48 horas.</li>
+            <li>Não praticar atividades físicas intensas nas primeiras 24h.</li>
+            <li>Não utilizar lâmina nas primeiras 48h após a sessão.</li>
+          </ul>
+        </div>
+      </td>
+    </tr>
+  </table>
+
+  <!-- FAQ Section -->
+  <h2 class="section-title">Perguntas Frequentes (FAQ)</h2>
+  
+  <h3>1. Quantas sessões são necessárias?</h3>
+  <p>Em média, são recomendadas de 6 a 10 sessões para obter uma redução drástica dos pelos. O número exato varia de acordo com a área do corpo, densidade do pelo, hormônios e fototipo.</p>
+
+  <h3>2. O procedimento dói?</h3>
+  <p>A sensação varia entre indivíduos, mas os lasers modernos contam com ponteiras ultra-resfriadas (até -10°C) que anestesiam a pele, tornando a aplicação confortável e praticamente indolor.</p>
+
+  <h3>3. É seguro para pele negra?</h3>
+  <p>Sim! Utilizando a tecnologia adequada (como o laser Nd:YAG ou sistemas Trilaser configurados corretamente), o procedimento é 100% seguro para peles negras e morenas escuras.</p>
+
+  <!-- CTA Box -->
+  <div class="cta-box">
+    <h3>Pronta para transformar a sua pele?</h3>
+    <p>Agende uma avaliação gratuita com nossos especialistas e monte um plano personalizado para você.</p>
+    <a href="#" class="btn-static">AGENDAR AVALIAÇÃO GRATUITA</a>
+  </div>
+
+  <div class="footer">
+    <p>&copy; 2026 Clínica de Estética & Depilação a Laser. Todos os direitos reservados. Conteúdo informativo.</p>
+  </div>
+
+</body>
+</html>
